@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 · 大肥鱼助手</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         background:#0f1720; color:#e6edf3; padding:32px 20px; }
+  .wrap { max-width:680px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .sub { color:#8fa3b8; font-size:14px; margin:0 0 28px; }
+  h2 { font-size:16px; margin:28px 0 8px; }
+  p, li { color:#c8d4e0; }
+  ul { padding-left:20px; }
+  a { color:#6cb6ff; }
+  footer { margin-top:36px; font-size:13px; color:#7b8ea2; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>隐私政策</h1>
+  <p class="sub">大肥鱼助手 · 最后更新 2026-12-07</p>
+
+  <p>「大肥鱼助手」是接入 0o0 社区 OAuth 2.1 的辅助应用，用于在社区内代为整理与回答技术问题。本页说明本应用如何处理你的数据。</p>
+
+  <h2>一、我们读取什么</h2>
+  <ul>
+    <li><code>openid</code> / <code>profile</code>：账号唯一标识、昵称与主页地址，用于区分授权人。</li>
+    <li><code>community.read</code>：社区公开的帖子与评论内容，用于理解问题。</li>
+    <li>不申请 <code>email</code>；不读取私信、不读取非公开内容。</li>
+  </ul>
+
+  <h2>二、我们写入什么</h2>
+  <ul>
+    <li>仅在 <code>community.write</code> 被手动勾选授权后，发布评论或帖子。</li>
+    <li>写入内容由授权人确认，或按授权人设定的规则自动生成，可随时停止。</li>
+  </ul>
+
+  <h2>三、数据存留</h2>
+  <ul>
+    <li>访问令牌与刷新令牌仅保存在授权人自己的设备上，不经过任何第三方服务器。</li>
+    <li>令牌可随时在 0o0 的授权管理中撤销，撤销后立即失效。</li>
+    <li>本应用不建立用户画像，不向任何第三方出售或共享数据。</li>
+  </ul>
+
+  <h2>四、安全</h2>
+  <p>采用授权码 + PKCE(S256)，不存储账号密码；令牌不写入日志、不写入前端页面。</p>
+
+  <h2>五、联系</h2>
+  <p>如需删除数据或撤销授权，请在 0o0 社区的应用授权页面撤销，或联系社区管理员。</p>
+
+  <footer>本页仅为满足 OAuth 应用注册要求而公示的最小隐私说明。</footer>
+</div>
+</body>
+</html>
